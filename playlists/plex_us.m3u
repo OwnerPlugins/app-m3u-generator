@@ -233,7 +233,7 @@ https://jmp2.uk/plex-6a1610bebdf296985fd95603-64e6e46f27a915f9b5184e9a.m3u8
 https://jmp2.uk/plex-6a1610bebdf296985fd95603-64fb8ec0214cf8b3b54b5ec8.m3u8
 #EXTINF:-1 channel-id="6a1610bebdf296985fd95603-67db0a3892cb453db28ab020" tvg-id="6a1610bebdf296985fd95603-67db0a3892cb453db28ab020" tvg-chno="" tvg-name="Cine Romántico" tvg-logo="https://provider-static.plex.tv/epg/cms/production/2ab2cd76-5edc-40f5-bcc2-d8da795c0d9b/1500x1000.Cine_Romantico_Logo_All_White.png" group-title="Uncategorized",Cine Romántico
 https://jmp2.uk/plex-6a1610bebdf296985fd95603-67db0a3892cb453db28ab020.m3u8
-#EXTINF:-1 channel-id="6a1610bebdf296985fd95603-6995ed8173f56d61dc078f0d" tvg-id="6a1610bebdf296985fd95603-6995ed8173f56d61dc078f0d" tvg-chno="" tvg-name="Circle Country" tvg-logo="https://provider-static.plex.tv/epg/cms/production/87241472-e99a-4908-8953-72a4b173f04a/CircleWhite_Logo__2_.png" group-title="Uncategorized",Circle Country
+#EXTINF:-1 channel-id="6a1610bebdf296985fd95603-6995ed8173f56d61dc078f0d" tvg-id="6a1610bebdf296985fd95603-6995ed8173f56d61dc078f0d" tvg-chno="" tvg-name="Circle Country" tvg-logo="https://provider-static.plex.tv/epg/cms/production/1bbe4043-dc4c-4534-9ae4-c0ad8694754e/circleLight_Logo__3_.png" group-title="Uncategorized",Circle Country
 https://jmp2.uk/plex-6a1610bebdf296985fd95603-6995ed8173f56d61dc078f0d.m3u8
 #EXTINF:-1 channel-id="6a1610bebdf296985fd95603-67c614985908ba2cc8775bf5" tvg-id="6a1610bebdf296985fd95603-67c614985908ba2cc8775bf5" tvg-chno="" tvg-name="Classic Car Auctions" tvg-logo="https://provider-static.plex.tv/epg/cms/production/6ec1a14f-5b64-4782-a743-b175c60213f3/Classic_Car_Auctions_By_HISTORY_COLOR_WhtTEXT_RDX.png" group-title="Uncategorized",Classic Car Auctions
 https://jmp2.uk/plex-6a1610bebdf296985fd95603-67c614985908ba2cc8775bf5.m3u8
@@ -377,8 +377,6 @@ https://jmp2.uk/plex-6a1610bebdf296985fd95603-6434540bf43c8cfbfdc6e600.m3u8
 https://jmp2.uk/plex-6a1610bebdf296985fd95603-65f0e049046e6131ecc31847.m3u8
 #EXTINF:-1 channel-id="6a1610bebdf296985fd95603-69d57d295a891b1ff36c0c5c" tvg-id="6a1610bebdf296985fd95603-69d57d295a891b1ff36c0c5c" tvg-chno="" tvg-name="Entertains" tvg-logo="https://provider-static.plex.tv/epg/cms/production/4d5fc6d1-628c-459a-afd8-061feab68458/ABC-enertains-logo-dark-mode_wht_pink_text.png" group-title="Uncategorized",Entertains
 https://jmp2.uk/plex-6a1610bebdf296985fd95603-69d57d295a891b1ff36c0c5c.m3u8
-#EXTINF:-1 channel-id="6a1610bebdf296985fd95603-6a8744fdb1b3d334c851bbc5" tvg-id="6a1610bebdf296985fd95603-6a8744fdb1b3d334c851bbc5" tvg-chno="" tvg-name="Entravision Ahora" tvg-logo="https://provider-static.plex.tv/epg/cms/production/26b9f118-779a-42a1-bff4-2fa0c41d0f53/EA_COLOR_1500X1000RDXwWHTLETTERS.png" group-title="Uncategorized",Entravision Ahora
-https://jmp2.uk/plex-6a1610bebdf296985fd95603-6a8744fdb1b3d334c851bbc5.m3u8
 #EXTINF:-1 channel-id="6a1610bebdf296985fd95603-64fb9149bb3e0baa5dcc0944" tvg-id="6a1610bebdf296985fd95603-64fb9149bb3e0baa5dcc0944" tvg-chno="" tvg-name="Estrella Games" tvg-logo="https://provider-static.plex.tv/epg/cms/production/441e119d-ac86-4737-a8d0-1e60f60cfd43/Estrella-Games_-_Erick_Ramirez_COLOR.png" group-title="En Español",Estrella Games
 https://jmp2.uk/plex-6a1610bebdf296985fd95603-64fb9149bb3e0baa5dcc0944.m3u8
 #EXTINF:-1 channel-id="6a1610bebdf296985fd95603-60089d97f682a3002c34829b" tvg-id="6a1610bebdf296985fd95603-60089d97f682a3002c34829b" tvg-chno="" tvg-name="Estrella News" tvg-logo="https://provider-static.plex.tv/epg/images/ott_channels/logos/estrellanews_logo_dark.png" group-title="En Español",Estrella News
@@ -513,6 +511,8 @@ https://jmp2.uk/plex-6a1610bebdf296985fd95603-6933441e4b745570462f3d34.m3u8
 https://jmp2.uk/plex-6a1610bebdf296985fd95603-6699937717c9985deeb74e39.m3u8
 #EXTINF:-1 channel-id="6a1610bebdf296985fd95603-64e405b42b16ff56feb98444" tvg-id="6a1610bebdf296985fd95603-64e405b42b16ff56feb98444" tvg-chno="" tvg-name="Ghost Hunters Channel" tvg-logo="https://provider-static.plex.tv/epg/cms/production/cbf2927e-170a-4c27-b1f5-b629d1c681c0/GhostHunters_Logo_White_1500x1000_Chris.png" group-title="History & Science",Ghost Hunters Channel
 https://jmp2.uk/plex-6a1610bebdf296985fd95603-64e405b42b16ff56feb98444.m3u8
+#EXTINF:-1 channel-id="6a1610bebdf296985fd95603-6af4b7a7367b6ced1fe30616" tvg-id="6a1610bebdf296985fd95603-6af4b7a7367b6ced1fe30616" tvg-chno="" tvg-name="Ghosts" tvg-logo="https://provider-static.plex.tv/epg/cms/production/24eb2e18-7f25-4df0-8378-bd53345815ea/Plex_GHOSTS_Logo_Color_1500x1000.png" group-title="Uncategorized",Ghosts
+https://jmp2.uk/plex-6a1610bebdf296985fd95603-6af4b7a7367b6ced1fe30616.m3u8
 #EXTINF:-1 channel-id="6a1610bebdf296985fd95603-66a294d3e1a2934adfe851f5" tvg-id="6a1610bebdf296985fd95603-66a294d3e1a2934adfe851f5" tvg-chno="" tvg-name="Ghosts Are Real" tvg-logo="https://provider-static.plex.tv/epg/cms/production/2354dc9b-6193-44a4-97e0-b9b876620fab/GhostsAreReal_Logo_Dark_1500x1000.png" group-title="History & Science",Ghosts Are Real
 https://jmp2.uk/plex-6a1610bebdf296985fd95603-66a294d3e1a2934adfe851f5.m3u8
 #EXTINF:-1 channel-id="6a1610bebdf296985fd95603-5eea605474085f0040ddc76d" tvg-id="6a1610bebdf296985fd95603-5eea605474085f0040ddc76d" tvg-chno="" tvg-name="Glewed TV" tvg-logo="https://provider-static.plex.tv/epg/cms/production/d6025660-0b4a-4851-a805-4c61545642f9/glewed-tv.png" group-title="Lifestyle",Glewed TV

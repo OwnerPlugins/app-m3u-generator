@@ -343,6 +343,8 @@ https://jmp2.uk/plu-66c870112630fc0008137ae2.m3u8
 https://jmp2.uk/plu-629e095e511d4b00070c9f44.m3u8
 #EXTINF:-1 channel-id="61c19af83fae0a00078c8918" tvg-id="61c19af83fae0a00078c8918" tvg-chno="102" tvg-name="Paradise Hotel" tvg-logo="https://images.pluto.tv/channels/61c19af83fae0a00078c8918/colorLogoPNG.png" group-title="Dansk reality & underholdning",Paradise Hotel
 https://jmp2.uk/plu-61c19af83fae0a00078c8918.m3u8
+#EXTINF:-1 channel-id="6ae9ff4d911b1261803fb30a" tvg-id="6ae9ff4d911b1261803fb30a" tvg-chno="3" tvg-name="Paradise Hotel: Ny sæson" tvg-logo="https://images.pluto.tv/channels/6ae9ff4d911b1261803fb30a/colorLogoPNG_1797434882779.png" group-title="Nyt på Pluto TV",Paradise Hotel: Ny sæson
+https://jmp2.uk/plu-6ae9ff4d911b1261803fb30a.m3u8
 #EXTINF:-1 channel-id="662b71658dd8160008fc3abf" tvg-id="662b71658dd8160008fc3abf" tvg-chno="105" tvg-name="Paradise Hotel: Under lagnerne" tvg-logo="https://images.pluto.tv/channels/662b71658dd8160008fc3abf/colorLogoPNG.png" group-title="Dansk reality & underholdning",Paradise Hotel: Under lagnerne
 https://jmp2.uk/plu-662b71658dd8160008fc3abf.m3u8
 #EXTINF:-1 channel-id="61c0b6cffb9ae40007d099fe" tvg-id="61c0b6cffb9ae40007d099fe" tvg-chno="991" tvg-name="Paw Patrol" tvg-logo="https://images.pluto.tv/channels/61c0b6cffb9ae40007d099fe/colorLogoPNG.png" group-title="For børn",Paw Patrol
@@ -429,7 +431,7 @@ https://jmp2.uk/plu-627254d6ba35210007e5d4ca.m3u8
 https://jmp2.uk/plu-65649791954b020008d09565.m3u8
 #EXTINF:-1 channel-id="6964ba787e92438c2754e924" tvg-id="6964ba787e92438c2754e924" tvg-chno="606" tvg-name="Rawhide" tvg-logo="https://images.pluto.tv/channels/6964ba787e92438c2754e924/colorLogoPNG_1768209194548.png" group-title="Klassiske tv-serier",Rawhide
 https://jmp2.uk/plu-6964ba787e92438c2754e924.m3u8
-#EXTINF:-1 channel-id="692ec3a76f84242a60f75f59" tvg-id="692ec3a76f84242a60f75f59" tvg-chno="10" tvg-name="Reality Awards" tvg-logo="https://images.pluto.tv/channels/692ec3a76f84242a60f75f59/colorLogoPNG_1766133823688.png" group-title="Dansk reality & underholdning",Reality Awards
+#EXTINF:-1 channel-id="692ec3a76f84242a60f75f59" tvg-id="692ec3a76f84242a60f75f59" tvg-chno="10" tvg-name="Reality Awards" tvg-logo="https://images.pluto.tv/channels/692ec3a76f84242a60f75f59/colorLogoPNG_1797601155855.png" group-title="Dansk reality & underholdning",Reality Awards
 https://jmp2.uk/plu-692ec3a76f84242a60f75f59.m3u8
 #EXTINF:-1 channel-id="660d714719ca71000849cc1f" tvg-id="660d714719ca71000849cc1f" tvg-chno="223" tvg-name="Realmadrid TV" tvg-logo="https://images.pluto.tv/channels/660d714719ca71000849cc1f/colorLogoPNG.png" group-title="Sport",Realmadrid TV
 https://jmp2.uk/plu-660d714719ca71000849cc1f.m3u8
@@ -465,7 +467,7 @@ https://jmp2.uk/plu-61c19d329b8260000744331b.m3u8
 https://jmp2.uk/plu-61fb988e032c0100077d5252.m3u8
 #EXTINF:-1 channel-id="68adb066f7d7f0a9b9ff5d32" tvg-id="68adb066f7d7f0a9b9ff5d32" tvg-chno="1000" tvg-name="Smølferne" tvg-logo="https://images.pluto.tv/channels/68adb066f7d7f0a9b9ff5d32/colorLogoPNG_1760363216935.png" group-title="For børn",Smølferne
 https://jmp2.uk/plu-68adb066f7d7f0a9b9ff5d32.m3u8
-#EXTINF:-1 channel-id="61c098df897b9d00070375c8" tvg-id="61c098df897b9d00070375c8" tvg-chno="154" tvg-name="South Park" tvg-logo="https://images.pluto.tv/channels/61c098df897b9d00070375c8/colorLogoPNG_1754471522651.png" group-title="South Park",South Park
+#EXTINF:-1 channel-id="61c098df897b9d00070375c8" tvg-id="61c098df897b9d00070375c8" tvg-chno="154" tvg-name="South Park" tvg-logo="https://images.pluto.tv/channels/61c098df897b9d00070375c8/colorLogoPNG_1797840870936.png" group-title="South Park",South Park
 https://jmp2.uk/plu-61c098df897b9d00070375c8.m3u8
 #EXTINF:-1 channel-id="660bff28516d260008479e23" tvg-id="660bff28516d260008479e23" tvg-chno="164" tvg-name="South Park Armageddon" tvg-logo="https://images.pluto.tv/channels/660bff28516d260008479e23/colorLogoPNG.png" group-title="South Park",South Park Armageddon
 https://jmp2.uk/plu-660bff28516d260008479e23.m3u8
@@ -475,6 +477,8 @@ https://jmp2.uk/plu-664f132c8ea5560008ce4d86.m3u8
 https://jmp2.uk/plu-65d87a66ec9fda0008a5ac11.m3u8
 #EXTINF:-1 channel-id="65d87a058145cb0008265c2e" tvg-id="65d87a058145cb0008265c2e" tvg-chno="156" tvg-name="South Park: Cartman Collection" tvg-logo="https://images.pluto.tv/channels/65d87a058145cb0008265c2e/colorLogoPNG.png" group-title="South Park",South Park: Cartman Collection
 https://jmp2.uk/plu-65d87a058145cb0008265c2e.m3u8
+#EXTINF:-1 channel-id="66fcedd95049580008d17ddf" tvg-id="66fcedd95049580008d17ddf" tvg-chno="55" tvg-name="South Park: Holiday Collection" tvg-logo="https://images.pluto.tv/channels/66fcedd95049580008d17ddf/colorLogoPNG_1732002274368.png" group-title="Jul på Pluto TV",South Park: Holiday Collection
+https://jmp2.uk/plu-66fcedd95049580008d17ddf.m3u8
 #EXTINF:-1 channel-id="664f0eaa8ce31100088036bd" tvg-id="664f0eaa8ce31100088036bd" tvg-chno="166" tvg-name="South Park: Into the Stars" tvg-logo="https://images.pluto.tv/channels/664f0eaa8ce31100088036bd/colorLogoPNG.png" group-title="South Park",South Park: Into the Stars
 https://jmp2.uk/plu-664f0eaa8ce31100088036bd.m3u8
 #EXTINF:-1 channel-id="65d879bd0d4561000805d190" tvg-id="65d879bd0d4561000805d190" tvg-chno="155" tvg-name="South Park: Kenny Collection" tvg-logo="https://images.pluto.tv/channels/65d879bd0d4561000805d190/colorLogoPNG.png" group-title="South Park",South Park: Kenny Collection
